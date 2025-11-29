@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">EP_ErwinCespedes_SensoresGeolocalizacion_291125</string>
+    <string name="aceler_metro">acelerómetro</string>
+    <string name="verificando_acelerometro">verificando acelerometro</string>
+    <string name="x_0_0_y_0_0_z_0_0" />
+    <string name="x_0">X: 0.0</string>
+    <string name="y_0">Y: 0.0</string>
+    <string name="z_0">Z: 0.0</string>
 </resources>
